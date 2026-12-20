@@ -1,5 +1,7 @@
 # BYWLED Portfolio - 个人作品集/门户主页
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square)](LICENSE)
+
 > 融合现代系统架构的前端主页，专注于打造流畅、高响应强防护的前端工程项目。
 
 ## 🚀 技术栈
@@ -221,7 +223,9 @@ pnpm build
 
 ## 📄 许可证
 
-Copyright © 2026 BYWLED. All rights reserved.
+本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，SPDX: `LicenseRef-MITNC-1.0`）协议发布，详见 [LICENSE](LICENSE)。
+
+Copyright © 2026 BYWled.
 
 ## 🔗 链接
 
